@@ -16,7 +16,7 @@ A referência inicial é o [inventário versionado](fontes/repositorios-e-cidade
 
 **Verificado por leitura** não significa **testado em execução**. Não transforme catálogo em capacidade homologada, README em garantia de arquitetura ou silêncio documental em inexistência.
 
-Use links por commit para comprovar afirmações e links da branch para descoberta atual. Quando fontes divergirem, registre ambas e investigue código/configuração da revisão. Não replique dados institucionais mutáveis ou privados.
+Use links por commit para comprovar afirmações e links da branch para descoberta atual. Quando fontes divergirem, registre ambas e investigue código/configuração da revisão. Não replique dados institucionais privados. Dados públicos que mudam com o tempo, como contratos, exigem link e data da consulta.
 
 ## Próximas contribuições úteis
 

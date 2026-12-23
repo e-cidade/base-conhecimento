@@ -1,6 +1,17 @@
 # Segurança e privacidade
 
-Use apenas dados sintéticos. Não versionar credenciais, tokens, dumps municipais, documentos pessoais ou logs identificáveis. O nome “zerado” ou “demo” não comprova anonimização de um banco.
+Use dados sintéticos em exemplos, testes e procedimentos. Não versionar credenciais, tokens, dumps municipais, documentos pessoais ou logs identificáveis. O nome “zerado” ou “demo” não comprova anonimização de um banco.
+
+## Exceção para atos públicos
+
+Informações de licitações, contratos e páginas oficiais podem ser citadas quando:
+
+- a fonte é pública e o registro traz o link e a data da consulta;
+- não há nomes de pessoas, documentos pessoais nem contatos, mesmo que apareçam na fonte;
+- não há endereços de sistemas internos, detalhes de infraestrutura ou vulnerabilidades;
+- o texto diferencia o que a fonte comprova do que é interpretação.
+
+Na dúvida, não publique e pergunte aos mantenedores. Dados extraídos de sistemas municipais continuam proibidos, ainda que o município os divulgue em parte.
 
 ## Limites de execução
 

@@ -18,7 +18,8 @@ Descreva o problema, o comportamento/documentação resultante e o escopo.
 ## Revisão
 
 - [ ] Diff focado e sem duplicação
-- [ ] Sem segredos, dados reais ou ações de produção
+- [ ] Sem segredos, dados pessoais, dados internos de municípios ou ações de produção
+- [ ] Atos públicos citados com link e data da consulta
 - [ ] Particularidades entre distribuições preservadas
 - [ ] Adaptadores consistentes com documentos canônicos
 - [ ] Pendências de governança/licença explícitas
