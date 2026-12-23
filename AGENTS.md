@@ -17,6 +17,6 @@ A organização do conhecimento é: documentação canônica → instruções do
 
 Faça mudanças focadas, rastreáveis, validadas e submetidas a revisão humana. Nesta preparação use a branch feature/estrutura-inicial-base-conhecimento e atualize PR #1; não altere main, faça merge ou crie tag.
 
-Nunca publique credenciais, dados pessoais ou dados reais de municípios. Use dados sintéticos e menor privilégio. Não execute migrações, ações destrutivas ou mudanças em produção sem autorização explícita. Preserve licenças/autoria e não adote licença definitiva sem deliberação comunitária.
+Nunca publique credenciais, dados pessoais ou dados internos de municípios. Informações de atos públicos seguem a [exceção para atos públicos](seguranca/README.md). Nos demais casos, use dados sintéticos e menor privilégio. Não execute migrações, ações destrutivas ou mudanças em produção sem autorização explícita. Preserve licenças/autoria e não adote licença definitiva sem deliberação comunitária.
 
 Antes de encerrar: revise diff, links, proveniência, consistência dos adaptadores, segurança e validações disponíveis. Relate resultados e limitações reais; não apresente teste não executado como aprovado. Contratos práticos estão em [agentes](agentes/README.md) e [procedimento de análise](skills/README.md).

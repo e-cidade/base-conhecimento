@@ -170,7 +170,7 @@ Validação documental disponível, com Node.js:
 node ferramentas/validar-documentacao.mjs
 ```
 
-Não inclua credenciais, dados pessoais ou dados reais de municípios nas contribuições. Consulte as [orientações de segurança](seguranca/README.md) antes de compartilhar material ou comunicar uma vulnerabilidade.
+Não inclua credenciais, dados pessoais ou dados internos de municípios nas contribuições. Atos públicos podem ser citados com fonte. Consulte as [orientações de segurança](seguranca/README.md) antes de compartilhar material ou comunicar uma vulnerabilidade.
 
 ## Autoria e licenciamento
 
