@@ -4,6 +4,30 @@ O e-Cidade reúne módulos e recursos para apoiar a gestão pública municipal. 
 
 Funcionalidades relacionadas são apresentadas em conjunto, como ISSQN/NFS-e, Contratos/Acordos e Agenda/Contatos. A disponibilidade e a abrangência de cada recurso dependem da versão, da configuração e da implantação adotadas. Integrações com órgãos externos dependem das respectivas configurações e homologações.
 
+## Páginas detalhadas
+
+Tarefas, regras, tabelas e telas de cada módulo:
+
+- [Patrimônio](patrimonio.md)
+- [Material e almoxarifado](material.md)
+- [Protocolo e processos](protocolo.md)
+
+As demais serão escritas aos poucos. Para contribuir com uma, siga a estrutura dessas três.
+
+### Como ler o nome das telas
+
+As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo, o tipo e a operação, como em `pat1_bens001.php`:
+
+| Parte | Significado mais comum |
+| --- | --- |
+| `pat`, `mat`, `pro` ou `prot` | Patrimônio, material e protocolo |
+| `1`, `2`, `3`, `4` | Cadastro, relatório, consulta e procedimento |
+| `001`, `002`, `003` em cadastros | Inclusão, alteração e exclusão |
+| `001`, `002` em relatórios | Filtros e emissão |
+| `.RPC.php` | Chamada feita pela tela, sem interface própria |
+
+É um costume observado nesses três módulos, com exceções. Confirme no arquivo.
+
 ## Índice
 
 - Financeiro e prestação de contas (9)
@@ -37,7 +61,7 @@ Funcionalidades relacionadas são apresentadas em conjunto, como ISSQN/NFS-e, Co
 | Compras | Solicitações e processos de aquisição. |
 | Licitações | Processos licitatórios, documentos e integração com PNCP. |
 | Contratos e acordos | Contratos, aditamentos e acompanhamento de acordos. |
-| Material / Almoxarifado | Estoque, movimentações e requisições de materiais. |
+| [Material / Almoxarifado](material.md) | Estoque, movimentações e requisições de materiais. |
 | Cadastro de fornecedores e materiais | Cadastros de apoio às compras. |
 
 ## Recursos Humanos e Pessoal
@@ -93,7 +117,7 @@ Funcionalidades relacionadas são apresentadas em conjunto, como ISSQN/NFS-e, Co
 
 | Módulo / conjunto funcional | Finalidade |
 | --- | --- |
-| Patrimônio | Bens, movimentações e inventário. |
+| [Patrimônio](patrimonio.md) | Bens, movimentações e inventário. |
 | Veículos / Frotas | Veículos, abastecimentos e manutenção. |
 | Obras | Cadastros e acompanhamento de obras. |
 | Habitação | Programas, inscrições e candidatos. |
@@ -107,7 +131,7 @@ Funcionalidades relacionadas são apresentadas em conjunto, como ISSQN/NFS-e, Co
 | Prefeitura On-line | Serviços municipais on-line. |
 | Site Institucional | Rotinas de conteúdo e portal institucional. |
 | Ouvidoria | Manifestações e acompanhamento de processos. |
-| Protocolo e processos | Cadastro, tramitação e consulta de processos. |
+| [Protocolo e processos](protocolo.md) | Cadastro, tramitação e consulta de processos. |
 | Portal da Transparência | Documentos e integração para publicação de informações. |
 | Atendimento e Projetos | Atendimentos e cadastros de projetos relacionados. |
 | Agenda e Contatos | Cadastros de contatos e rotinas de agenda. |
@@ -132,7 +156,7 @@ Funcionalidades relacionadas são apresentadas em conjunto, como ISSQN/NFS-e, Co
 
 ## Proveniência e limites
 
-Conteúdo transferido sem alterações do [README do modulos-ecidade](https://github.com/e-cidade/modulos-ecidade/blob/5666094741f857bc2528976493add07688f0b47e/README.md), onde o histórico anterior permanece. Esta página passa a ser a versão mantida.
+O catálogo foi transferido do [README do modulos-ecidade](https://github.com/e-cidade/modulos-ecidade/blob/5666094741f857bc2528976493add07688f0b47e/README.md), onde o histórico anterior permanece. Esta página passa a ser a versão mantida.
 
 O catálogo descreve finalidades. Não comprova que um módulo exista ou esteja homologado em cada distribuição; confirme no código da revisão utilizada.
 
