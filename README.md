@@ -48,6 +48,7 @@ O espaço é comunitário e impessoal, sem preferência por organizações, pres
 | Preparar uma investigação ou ambiente de desenvolvimento | [Desenvolvimento e qualidade](desenvolvimento/README.md) |
 | Encontrar orientações de operação e uso | [Manuais](manuais/README.md) |
 | Analisar integrações | [Integrações](integracoes/README.md) |
+| Encontrar e avaliar licitações | [Licitações](licitacoes/README.md) |
 | Trabalhar com IA | [ChatGPT](ferramentas/chatgpt/README.md), [Codex](ferramentas/codex/README.md), [Copilot](ferramentas/copilot/README.md) e [Claude Code](ferramentas/claude/README.md) |
 | Compartilhar uma descoberta ou corrigir uma informação | [Guia de contribuição](governanca/contribuicao.md) |
 
@@ -63,6 +64,7 @@ Antes de aplicar uma orientação técnica, identifique a distribuição e o com
 | [Padrões](padroes/README.md) | Convenções documentais e critérios de revisão |
 | [Manuais](manuais/README.md) | Localização e uso dos materiais de referência |
 | [Integrações](integracoes/README.md) | Contratos, compatibilidade e limites das integrações |
+| [Licitações](licitacoes/README.md) | Termos de busca, portais, editais de referência e exigências recorrentes |
 | [Agentes](agentes/README.md) | Contratos de papéis para análise, documentação e revisão |
 | [Procedimentos reutilizáveis](skills/README.md) | Método de análise rastreável, independente de ferramenta |
 | [Prompts](prompts/README.md) | Modelos para tarefas recorrentes |
