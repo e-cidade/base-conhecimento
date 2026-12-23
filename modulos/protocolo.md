@@ -11,6 +11,7 @@ Registra processos administrativos e acompanha sua passagem entre departamentos.
 | Abrir processo | [`pro4_protprocesso001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/pro4_protprocesso001.php) |
 | Definir tipos de processo e andamento padrão | [`pro1_tipoproc001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/pro1_tipoproc001.php), [`pro1_andpadrao001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/pro1_andpadrao001.php) |
 | Transferir para outro departamento | [`pro4_proctransfer001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/pro4_proctransfer001.php) |
+| Receber processo transferido | [`pro4_concluitrans001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/pro4_concluitrans001.php) |
 | Incluir despacho interno | [`pro4_procandamint001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/pro4_procandamint001.php) |
 | Anexar documentos | [`prot4_processodocumento001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/prot4_processodocumento001.php) |
 | Apensar processos | [`prot4_apensarprocesso001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/prot4_apensarprocesso001.php) |
@@ -29,9 +30,9 @@ A pasta também guarda telas de obras, alvará e habite-se, que não são tratad
 
 ## Regras que o código aplica
 
-- Se a transferência indicar um usuário, só ele pode receber. Sem usuário, qualquer pessoa do departamento de destino pode ([`receber`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/model/processoProtocolo.model.php#L390)).
+- Na tela de recebimento, só aparecem transferências para o departamento atual, sem usuário definido ou destinadas ao usuário conectado ([`pro4_concluitrans001.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/pro4_concluitrans001.php#L124)). O método `receber` não repete essa verificação; quem o chama de outro ponto do código precisa validar o destinatário.
 - O andamento padrão define a sequência de departamentos de cada tipo de processo e indica o próximo destino ([`transferirPorAndamentoPadrao`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/model/processoProtocolo.model.php#L656)).
-- Só o departamento em que o processo está pode anexar documentos ([mensagem do sistema](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/mensagens/patrimonial/protocolo/prot4_processodocumento.json)).
+- Só o departamento em que o processo está pode anexar documentos ([`prot4_processodocumento.RPC.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/protocolo/prot4_processodocumento.RPC.php#L110)).
 - Cada arquivo anexado pode ter até 30 MB ([mensagem do sistema](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/mensagens/patrimonial/protocolo/ProcessoDocumento.json)).
 - A numeração é controlada por ano. Um parâmetro global define se ela é única ou separada por instituição ([`ProcessoProtocoloNumeracao.model.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/model/protocolo/ProcessoProtocoloNumeracao.model.php)).
 
