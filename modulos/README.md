@@ -11,8 +11,11 @@ Tarefas, regras, tabelas e telas de cada módulo:
 - [Patrimônio](patrimonio.md)
 - [Material e almoxarifado](material.md)
 - [Protocolo e processos](protocolo.md)
+- [Compras](compras.md)
+- [Licitações](licitacoes.md)
+- [Contratos](contratos.md)
 
-As demais serão escritas aos poucos. Para contribuir com uma, siga a estrutura dessas três.
+As demais serão escritas aos poucos. Para contribuir com uma, siga a estrutura dessas páginas.
 
 ### Como ler o nome das telas
 
@@ -21,12 +24,13 @@ As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo,
 | Parte | Significado mais comum |
 | --- | --- |
 | `pat`, `mat`, `pro` ou `prot` | Patrimônio, material e protocolo |
+| `com`, `lic`, `aco` ou `ac` | Compras, licitações e contratos |
 | `1`, `2`, `3`, `4` | Cadastro, relatório, consulta e procedimento |
 | `001`, `002`, `003` em cadastros | Inclusão, alteração e exclusão |
 | `001`, `002` em relatórios | Filtros e emissão |
 | `.RPC.php` | Chamada feita pela tela, sem interface própria |
 
-É um costume observado nesses três módulos, com exceções. Confirme no arquivo.
+É um costume observado nesses módulos, com exceções. Confirme no arquivo.
 
 ## Índice
 
@@ -58,11 +62,11 @@ As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo,
 
 | Módulo / conjunto funcional | Finalidade |
 | --- | --- |
-| Compras | Solicitações e processos de aquisição. |
-| Licitações | Processos licitatórios, documentos e integração com PNCP. |
-| Contratos e acordos | Contratos, aditamentos e acompanhamento de acordos. |
+| [Compras](compras.md) | Solicitações e processos de aquisição. |
+| [Licitações](licitacoes.md) | Processos licitatórios, documentos e integração com PNCP. |
+| [Contratos e acordos](contratos.md) | Contratos, aditamentos e acompanhamento de acordos. |
 | [Material / Almoxarifado](material.md) | Estoque, movimentações e requisições de materiais. |
-| Cadastro de fornecedores e materiais | Cadastros de apoio às compras. |
+| [Cadastro de fornecedores e materiais](compras.md) | Cadastros de apoio às compras. |
 
 ## Recursos Humanos e Pessoal
 
