@@ -1,0 +1,194 @@
+{
+  "aviso": "Candidatos coletados automaticamente e NÃO revisados. Fornecedor contratado não comprova qual sistema está em uso.",
+  "fonte": "https://pncp.gov.br",
+  "consultado_em": "2026-12-23",
+  "consultas": [
+    {
+      "termo": "e-cidade software",
+      "total": 147,
+      "lidos": 147
+    },
+    {
+      "termo": "\"sistema e-cidade\"",
+      "total": 18,
+      "lidos": 18
+    },
+    {
+      "termo": "\"software e-cidade\"",
+      "total": null,
+      "lidos": 0,
+      "erro": "ECONNRESET"
+    },
+    {
+      "termo": "ecidade",
+      "total": 0,
+      "lidos": 0
+    },
+    {
+      "termo": "\"software público brasileiro\"",
+      "total": 3,
+      "lidos": 3
+    },
+    {
+      "termo": "software livre gestão pública municipal",
+      "total": 9,
+      "lidos": 9
+    }
+  ],
+  "registros": [
+    {
+      "municipio_ibge": "3106200",
+      "municipio": "Belo Horizonte",
+      "uf": "MG",
+      "orgao": "BELO HORIZONTE CAMARA MUNICIPAL",
+      "fornecedor": "CONTASS SISTEMAS PUBLICOS LTDA.",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2024-07-15",
+      "vigencia_fim": "2026-07-14",
+      "fonte": "https://pncp.gov.br/app/contratos/17316563000196/2024/92"
+    },
+    {
+      "municipio_ibge": "3151206",
+      "municipio": "Pirapora",
+      "uf": "MG",
+      "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+      "fornecedor": "CONTASS SISTEMAS PUBLICOS LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2026-08-11",
+      "vigencia_fim": "2027-08-11",
+      "fonte": "https://pncp.gov.br/app/contratos/23535271000147/2026/17"
+    },
+    {
+      "municipio_ibge": "3160504",
+      "municipio": "Santo Antônio do Rio Abaixo",
+      "uf": "MG",
+      "orgao": "MUNICIPIO DE SANTO ANTONIO DO RIO ABAIXO",
+      "fornecedor": "C R R OLIVEIRA SISTEMAS",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2024-08-08",
+      "vigencia_fim": "2025-08-07",
+      "fonte": "https://pncp.gov.br/app/contratos/18303248000197/2024/56"
+    },
+    {
+      "municipio_ibge": "3167202",
+      "municipio": "Sete Lagoas",
+      "uf": "MG",
+      "orgao": "MUNICIPIO DE SETE LAGOAS",
+      "fornecedor": "LICITAR DIGITAL SERVICOS EM TECNOLOGIA DA INFORMACAO LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2024-08-01",
+      "vigencia_fim": "2029-08-01",
+      "fonte": "https://pncp.gov.br/app/contratos/24996969000122/2024/38"
+    },
+    {
+      "municipio_ibge": "3303302",
+      "municipio": "Niterói",
+      "uf": "RJ",
+      "orgao": "MUNICIPIO DE NITEROI",
+      "fornecedor": "DBSELLER SERVICOS DE INFORMATICA LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2026-05-06",
+      "vigencia_fim": "2029-05-05",
+      "fonte": "https://pncp.gov.br/app/contratos/28521748000159/2026/53"
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio": "Paty do Alferes",
+      "uf": "RJ",
+      "orgao": "MUNICIPIO DE PATY DO ALFERES",
+      "fornecedor": "Techcidade Inovações Tecnologicas LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2026-02-20",
+      "vigencia_fim": "2027-02-20",
+      "fonte": "https://pncp.gov.br/app/contratos/31844889000117/2026/37"
+    },
+    {
+      "municipio_ibge": "3303856",
+      "municipio": "Paty do Alferes",
+      "uf": "RJ",
+      "orgao": "MUNICIPIO DE PATY DO ALFERES",
+      "fornecedor": "TECHCIDADE INOVAÇÕES TECNOLOGICAS LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2024-03-25",
+      "vigencia_fim": "2024-09-25",
+      "fonte": "https://pncp.gov.br/app/contratos/31844889000117/2024/20"
+    },
+    {
+      "municipio_ibge": "1100205",
+      "municipio": "Porto Velho",
+      "uf": "RO",
+      "orgao": "MUNICIPIO DE PORTO VELHO",
+      "fornecedor": "SISTEMATECH DESENVOLVIMENTO DE SOFTWARE LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2025-04-04",
+      "vigencia_fim": "2027-04-04",
+      "fonte": "https://pncp.gov.br/app/contratos/05903125000145/2025/131"
+    },
+    {
+      "municipio_ibge": "4302659",
+      "municipio": "Brochier",
+      "uf": "RS",
+      "orgao": "MUNICIPIO DE BROCHIER",
+      "fornecedor": "LIBRE SOLUCOES EM TECNOLOGIA LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2024-11-01",
+      "vigencia_fim": "2025-11-01",
+      "fonte": "https://pncp.gov.br/app/contratos/91693309000160/2024/161"
+    },
+    {
+      "municipio_ibge": "4317103",
+      "municipio": "Sant'Ana do Livramento",
+      "uf": "RS",
+      "orgao": "MUNICIPIO DE SANTANA DO LIVRAMENTO",
+      "fornecedor": "DBSELLER SERVICOS DE INFORMATICA LTDA - EPP",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2025-12-17",
+      "vigencia_fim": "2026-12-17",
+      "fonte": "https://pncp.gov.br/app/contratos/88124961000159/2025/150"
+    },
+    {
+      "municipio_ibge": "4317103",
+      "municipio": "Sant'Ana do Livramento",
+      "uf": "RS",
+      "orgao": "MUNICIPIO DE SANTANA DO LIVRAMENTO",
+      "fornecedor": "DINNA INDUSTRIA COMERCIO E SERVICOS LTDA - EM RECUPERACAO JU",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2025-12-04",
+      "vigencia_fim": "2026-06-30",
+      "fonte": "https://pncp.gov.br/app/contratos/88124961000159/2025/151"
+    },
+    {
+      "municipio_ibge": "4318002",
+      "municipio": "São Borja",
+      "uf": "RS",
+      "orgao": "SAO BORJA CAMARA MUNICIPAL DE VEREADORES",
+      "fornecedor": "DBSELLER SERVICOS DE INFORMATICA LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2026-12-05",
+      "vigencia_fim": "2027-12-05",
+      "fonte": "https://pncp.gov.br/app/contratos/90791997000138/2026/14"
+    },
+    {
+      "municipio_ibge": "4318002",
+      "municipio": "São Borja",
+      "uf": "RS",
+      "orgao": "SAO BORJA CAMARA MUNICIPAL DE VEREADORES",
+      "fornecedor": "DBSELLER SERVICOS DE INFORMATICA LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2024-12-02",
+      "vigencia_fim": "2025-12-02",
+      "fonte": "https://pncp.gov.br/app/contratos/90791997000138/2024/26"
+    },
+    {
+      "municipio_ibge": "4318002",
+      "municipio": "São Borja",
+      "uf": "RS",
+      "orgao": "MUNICIPIO DE SAO BORJA",
+      "fornecedor": "DBSELLER SERVIÇOS DE INFORMATICA LTDA",
+      "cita_ecidade": true,
+      "vigencia_inicio": "2024-07-19",
+      "vigencia_fim": "2025-07-19",
+      "fonte": "https://pncp.gov.br/app/contratos/88489786000101/2024/49"
+    }
+  ]
+}

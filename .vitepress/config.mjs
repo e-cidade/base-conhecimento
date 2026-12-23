@@ -8,7 +8,7 @@ const repositorio = 'https://github.com/e-cidade/base-conhecimento';
 
 // Ordem das áreas no menu. Pastas novas aparecem sozinhas, depois destas.
 const ordem = [
-  'documentacao', 'arquitetura', 'modulos', 'desenvolvimento', 'padroes', 'manuais',
+  'documentacao', 'arquitetura', 'modulos', 'municipios', 'desenvolvimento', 'padroes', 'manuais',
   'integracoes', 'licitacoes', 'agentes', 'skills', 'prompts', 'ferramentas',
   'seguranca', 'governanca',
 ];
@@ -89,6 +89,14 @@ export default defineConfig({
         md.renderer.rules[regra] = (...args) => original(...args).replaceAll('{{', '&#123;&#123;');
       }
 
+      // O comentário <!-- mapa-ecidade --> fica invisível no GitHub e vira o mapa no site.
+      md.core.ruler.push('mapa-ecidade', estado => {
+        const i = estado.tokens.findIndex(t => t.type === 'inline' && t.content.trim() === '<!-- mapa-ecidade -->');
+        if (i < 0) return;
+        const mapa = new estado.Token('html_block', '', 0);
+        mapa.content = '<MapaEcidade />\n';
+        estado.tokens.splice(i - 1, 3, mapa);
+      });
       md.core.ruler.push('readme-para-index', estado => {
         for (const bloco of estado.tokens) {
           for (const token of bloco.children ?? []) {
