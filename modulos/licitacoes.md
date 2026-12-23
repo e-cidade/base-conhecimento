@@ -76,7 +76,7 @@ Propostas e julgamento usam as tabelas de orçamento do módulo de [compras](com
 
 - **[Compras](compras.md):** os itens vêm do processo de compras.
 - **[Contratos](contratos.md):** um contrato pode nascer da licitação.
-- **Empenho:** a autorização pode ser gerada pela licitação.
+- **[Empenho](empenho.md):** a autorização pode ser gerada pela licitação.
 - **PNCP:** publicação de avisos, resultados, atas e empenhos.
 
 ## Manual

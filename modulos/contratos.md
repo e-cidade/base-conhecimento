@@ -72,7 +72,7 @@ Apesar do nome, `ac04_aditavigencia001.php` abre o aditivo de reequilíbrio. O d
 ## Ligação com outros módulos
 
 - **[Compras](compras.md) e [Licitações](licitacoes.md):** são origens possíveis do contrato, que também pode ser manual ou vir de empenho.
-- **Empenho:** o contrato gera autorizações e guarda os empenhos vinculados.
+- **[Empenho](empenho.md):** o contrato gera autorizações e guarda os empenhos vinculados.
 - **Contabilidade:** o RPC dos apostilamentos fica em [`con4_contratoapostilamento.RPC.php`](https://github.com/e-cidade/e-cidade-Contass/blob/d6c651f2553f9e619ced489d6fc7707ad255bd20/resources/legacy/contabilidade/con4_contratoapostilamento.RPC.php), fora da pasta `acordo`.
 - **PNCP:** publicação de contratos e termos.
 

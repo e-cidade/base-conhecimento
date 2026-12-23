@@ -69,7 +69,7 @@ Registra o que cada departamento precisa comprar, reúne os pedidos em processos
 
 - **[Licitações](licitacoes.md):** a licitação usa os itens do processo de compras.
 - **[Contratos](contratos.md):** um contrato pode nascer do processo de compras.
-- **Empenho:** a autorização gerada aqui segue para o empenho.
+- **[Empenho](empenho.md):** a autorização gerada aqui segue para o empenho.
 - **[Material](material.md):** a ordem de compra é recebida no almoxarifado.
 - **[Protocolo](protocolo.md):** o fornecedor usa o cadastro geral (CGM).
 
