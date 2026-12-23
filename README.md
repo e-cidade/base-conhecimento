@@ -126,6 +126,23 @@ Mantenha documentação e código em pastas separadas. No VS Code, use **File �
 
 Para contribuir, crie uma branch de tarefa e siga o guia da comunidade. A branch main reúne o conteúdo integrado; isso não significa que uma release ou tag tenha sido publicada.
 
+## Editar o site
+
+O site é gerado a partir dos arquivos `.md` deste repositório.
+
+- **Corrigir uma página:** use o link **Editar esta página no GitHub**, no rodapé dela.
+- **Criar uma página:** adicione um arquivo `.md` na pasta da área. O menu usa o primeiro título (`# Título`) como nome.
+- **Criar uma área:** crie uma pasta com um `README.md`, que será a página inicial dela.
+
+Depois que o Pull Request é integrado à branch main, o site é publicado automaticamente. Links quebrados entre páginas impedem a publicação.
+
+Para ver o resultado antes, com Node.js 20 ou superior:
+
+```sh
+npm ci
+npm run dev
+```
+
 ## Colabore com a comunidade
 
 Contribuições podem começar por uma correção pequena: um link desatualizado, uma explicação mais clara, uma diferença entre versões ou um procedimento validado com dados sintéticos.
