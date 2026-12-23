@@ -1,0 +1,259 @@
+{
+  "descricao": "Municípios com registro público de uso do e-Cidade. Levantamento em construção: ausência não significa que o município não usa.",
+  "registros": [
+    {
+      "ibge": "3106200",
+      "municipio": "Belo Horizonte",
+      "uf": "MG",
+      "latitude": -19.9027,
+      "longitude": -43.96,
+      "situacao": "a_confirmar",
+      "orgao": "Câmara Municipal",
+      "resumo": "Contrato da Câmara encerrado; uso atual não verificado. Não se refere à prefeitura.",
+      "vigencia_fim": "2026-07-14",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 92/2024",
+          "url": "https://pncp.gov.br/app/contratos/17316563000196/2024/92"
+        }
+      ]
+    },
+    {
+      "ibge": "3151206",
+      "municipio": "Pirapora",
+      "uf": "MG",
+      "latitude": -17.3933,
+      "longitude": -44.8674,
+      "situacao": "em_uso",
+      "orgao": "Serviço Autônomo de Água e Esgoto",
+      "resumo": "Contrato vigente de implantação do e-Cidade no SAAE. O uso pela prefeitura não foi confirmado.",
+      "vigencia_fim": "2027-08-11",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 17/2026",
+          "url": "https://pncp.gov.br/app/contratos/23535271000147/2026/17"
+        }
+      ]
+    },
+    {
+      "ibge": "3160504",
+      "municipio": "Santo Antônio do Rio Abaixo",
+      "uf": "MG",
+      "latitude": -19.2414,
+      "longitude": -43.249,
+      "situacao": "a_confirmar",
+      "orgao": "Prefeitura",
+      "resumo": "Contrato do módulo de educação encerrado; uso atual não verificado.",
+      "vigencia_fim": "2025-08-07",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 56/2024",
+          "url": "https://pncp.gov.br/app/contratos/18303248000197/2024/56"
+        }
+      ]
+    },
+    {
+      "ibge": "3167202",
+      "municipio": "Sete Lagoas",
+      "uf": "MG",
+      "latitude": -19.4373,
+      "longitude": -44.2535,
+      "situacao": "em_uso",
+      "orgao": "Prefeitura",
+      "resumo": "Contrato de plataforma de licitações cita integração com o \"sistema e-Cidade utilizado pelo município\".",
+      "vigencia_fim": null,
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 38/2024",
+          "url": "https://pncp.gov.br/app/contratos/24996969000122/2024/38"
+        },
+        {
+          "titulo": "Prefeitura de Sete Lagoas — e-Cidade Cidadão",
+          "url": "https://ecidadao.setelagoas.mg.gov.br/"
+        },
+        {
+          "titulo": "Prefeitura de Sete Lagoas — Portal institucional com acesso ao e-Cidade",
+          "url": "https://www.setelagoas.mg.gov.br/"
+        }
+      ]
+    },
+    {
+      "ibge": "3303302",
+      "municipio": "Niterói",
+      "uf": "RJ",
+      "latitude": -22.9151,
+      "longitude": -43.0547,
+      "situacao": "em_uso",
+      "orgao": "Prefeitura",
+      "resumo": "Contrato vigente de serviços para versão customizada do e-Cidade.",
+      "vigencia_fim": "2029-05-05",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 53/2026",
+          "url": "https://pncp.gov.br/app/contratos/28521748000159/2026/53"
+        },
+        {
+          "titulo": "Prefeitura de Niterói — Perguntas frequentes do processo eletrônico, item 18",
+          "url": "https://niteroi.rj.gov.br/processo-eletronico/"
+        },
+        {
+          "titulo": "Transformação Digital de Niterói — Serviços digitais e suporte ao e-Cidade",
+          "url": "https://www.transformacaodigital.niteroi.rj.gov.br/servicos-digitais/"
+        }
+      ]
+    },
+    {
+      "ibge": "3303856",
+      "municipio": "Paty do Alferes",
+      "uf": "RJ",
+      "latitude": -22.367,
+      "longitude": -43.404,
+      "situacao": "em_uso",
+      "orgao": "Prefeitura",
+      "resumo": "Contrato vigente de suporte aos módulos tributários e de nota fiscal.",
+      "vigencia_fim": "2027-02-20",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 37/2026",
+          "url": "https://pncp.gov.br/app/contratos/31844889000117/2026/37"
+        }
+      ]
+    },
+    {
+      "ibge": "3303906",
+      "municipio": "Petrópolis",
+      "uf": "RJ",
+      "latitude": -22.398,
+      "longitude": -43.1568,
+      "situacao": "em_uso",
+      "orgao": "Prefeitura",
+      "resumo": "Catálogo de serviços da prefeitura apresenta o e-Cidade como sistema de gestão.",
+      "vigencia_fim": null,
+      "consultado_em": "2026-10-21",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Petrópolis — Serviço e-Cidade",
+          "url": "https://www.petropolis.rj.gov.br/pmp/index.php/servico/142-e-cidade"
+        }
+      ]
+    },
+    {
+      "ibge": "3304524",
+      "municipio": "Rio das Ostras",
+      "uf": "RJ",
+      "latitude": -22.4542,
+      "longitude": -41.9465,
+      "situacao": "em_uso",
+      "orgao": "Prefeitura",
+      "resumo": "Formulário oficial de solicitação de acesso ao e-Cidade.",
+      "vigencia_fim": null,
+      "consultado_em": "2026-10-21",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Rio das Ostras — Solicitação de acesso ao e-Cidade",
+          "url": "https://ecidade.riodasostras.rj.gov.br/e-cidade/formulario/formulario.php"
+        }
+      ]
+    },
+    {
+      "ibge": "3306305",
+      "municipio": "Volta Redonda",
+      "uf": "RJ",
+      "latitude": -22.4909,
+      "longitude": -44.0889,
+      "situacao": "em_uso",
+      "orgao": "Secretaria Municipal de Fazenda",
+      "resumo": "Página oficial de acesso ao e-Cidade.",
+      "vigencia_fim": null,
+      "consultado_em": "2026-10-21",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Volta Redonda — Página e-Cidade da Secretaria de Fazenda",
+          "url": "https://www2.voltaredonda.rj.gov.br/smf/mod/e-cidade/"
+        }
+      ]
+    },
+    {
+      "ibge": "1100205",
+      "municipio": "Porto Velho",
+      "uf": "RO",
+      "latitude": -9.1536,
+      "longitude": -64.3068,
+      "situacao": "a_confirmar",
+      "orgao": "Prefeitura",
+      "resumo": "Contrato vigente cita o e-Cidade, mas inclui migração de dados. Falta confirmar se o sistema continua em uso.",
+      "vigencia_fim": "2027-04-04",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 131/2025",
+          "url": "https://pncp.gov.br/app/contratos/05903125000145/2025/131"
+        }
+      ]
+    },
+    {
+      "ibge": "4302659",
+      "municipio": "Brochier",
+      "uf": "RS",
+      "latitude": -29.537,
+      "longitude": -51.6223,
+      "situacao": "a_confirmar",
+      "orgao": "Prefeitura",
+      "resumo": "Contrato de suporte encerrado; uso atual não verificado.",
+      "vigencia_fim": "2025-11-01",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 161/2024",
+          "url": "https://pncp.gov.br/app/contratos/91693309000160/2024/161"
+        }
+      ]
+    },
+    {
+      "ibge": "4317103",
+      "municipio": "Sant'Ana do Livramento",
+      "uf": "RS",
+      "latitude": -30.7384,
+      "longitude": -55.5623,
+      "situacao": "a_confirmar",
+      "orgao": "Prefeitura",
+      "resumo": "Contratos emergenciais encerrados em 2026; continuidade não verificada.",
+      "vigencia_fim": "2026-12-17",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 150/2025",
+          "url": "https://pncp.gov.br/app/contratos/88124961000159/2025/150"
+        }
+      ]
+    },
+    {
+      "ibge": "4318002",
+      "municipio": "São Borja",
+      "uf": "RS",
+      "latitude": -28.7467,
+      "longitude": -55.7966,
+      "situacao": "em_uso",
+      "orgao": "Câmara Municipal",
+      "resumo": "Contrato vigente na Câmara. O da prefeitura localizado no PNCP terminou em 19/07/2025.",
+      "vigencia_fim": "2027-12-05",
+      "consultado_em": "2026-12-23",
+      "fontes": [
+        {
+          "titulo": "PNCP: contrato 14/2026 (Câmara)",
+          "url": "https://pncp.gov.br/app/contratos/90791997000138/2026/14"
+        },
+        {
+          "titulo": "PNCP: contrato 49/2024 (prefeitura)",
+          "url": "https://pncp.gov.br/app/contratos/88489786000101/2024/49"
+        }
+      ]
+    }
+  ]
+}

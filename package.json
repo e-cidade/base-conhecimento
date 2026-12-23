@@ -6,7 +6,7 @@
     "dev": "vitepress dev",
     "build": "vitepress build",
     "preview": "vitepress preview",
-    "validar": "node ferramentas/validar-documentacao.mjs"
+    "validar": "node ferramentas/validar-documentacao.mjs && node ferramentas/validar-municipios.mjs"
   },
   "engines": {
     "node": ">=20"
