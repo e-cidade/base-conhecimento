@@ -12,7 +12,6 @@ A empresa mais bem classificada demonstra o sistema antes da contratação. O cr
 | Itiúba (BA) | 95% dos requisitos funcionais de cada aplicativo; item considerado de grande importância pode desclassificar |
 | Poço Redondo (SE) | 90% dos requisitos nativos da solução |
 | Laguna (SC) | 85% por módulo; o restante deve ser implementado sem custo adicional |
-| Goioerê (PR) | 70% dos requisitos avaliáveis e 100% dos obrigatórios |
 | Piraí (RJ) | 70% das especificações de cada sistema não comprovado por atestado |
 
 Repare se o percentual vale por módulo ou no total. Poço Redondo proíbe desenvolver ou corrigir código durante a demonstração.
@@ -37,9 +36,9 @@ Isso afeta propostas que combinam o e-Cidade com outros sistemas livres.
 
 | Requisito | Exemplos na amostra |
 | --- | --- |
-| Padrão SIAFIC (Decreto nº 10.540/2020) | Piraí, Baependi, Porto Feliz, Itiúba, Santa Mercedes e Áurea |
+| Padrão SIAFIC (Decreto nº 10.540/2020) | Piraí, Baependi, Porto Feliz, Itiúba e Santa Mercedes |
 | Sistema 100% web | Baependi, que não aceita atestado só de cliente-servidor |
-| Disponibilidade mensal | 99,5% em Porto Feliz, Baependi e SAAE de Linhares; 99% em Poço Redondo e Goioerê |
+| Disponibilidade mensal | 99,5% em Porto Feliz, Baependi e SAAE de Linhares; 99% em Poço Redondo |
 | Certificações da hospedagem | Porto Feliz: data center Tier 3 e ISO/IEC 20000-1, 27001, 27017 e 27701 (a última substituível por declaração de conformidade com a LGPD) |
 | Banco de dados livre | Santa Mercedes cita Firebird e PostgreSQL |
 | Migração de dados | Presente em todos; Baependi dá até 180 dias |
@@ -50,7 +49,7 @@ Em Porto Feliz, as certificações são exigidas do ambiente de hospedagem, que 
 ## Habilitação
 
 - **Atestado de capacidade técnica:** exigido com frequência. Veja se precisa citar módulos, migração ou integração com o Tribunal de Contas, como o SIGFIS em Piraí.
-- **Patrimônio líquido:** 10% do valor estimado em Piraí e 10% do valor da proposta no SAAE de Linhares. Em Poço Redondo, Itiúba e Goioerê, o patrimônio é a alternativa para quem não atinge os índices contábeis.
+- **Patrimônio líquido:** 10% do valor estimado em Piraí e 10% do valor da proposta no SAAE de Linhares. Em Poço Redondo e Itiúba, o patrimônio é a alternativa para quem não atinge os índices contábeis.
 - **Garantia:** Baependi exige garantia contratual de 2% do valor inicial.
 
 ## Antes de decidir
