@@ -1,5 +1,5 @@
 <script setup>
-import { computed, ref } from 'vue';
+import { computed, shallowRef } from 'vue';
 import brasil from './brasil.json';
 import { registros } from '../../municipios/dados/ecidade.json';
 
@@ -11,7 +11,8 @@ const situacoes = { em_uso: 'Com registro de uso', a_confirmar: 'A confirmar' };
 const total = situacao => registros.filter(r => r.situacao === situacao).length;
 const data = iso => iso?.split('-').reverse().join('/');
 
-const escolhido = ref(null);
+// shallowRef mantém a identidade do registro, usada para destacar o ponto.
+const escolhido = shallowRef(null);
 const estados = computed(() => {
   const grupos = {};
   for (const r of registros) (grupos[r.uf] ??= []).push(r);
