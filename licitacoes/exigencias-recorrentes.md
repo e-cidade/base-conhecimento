@@ -62,4 +62,4 @@ Em Porto Feliz, as certificações são exigidas do ambiente de hospedagem, que 
 - [ ] Verifiquei prazos de esclarecimento e impugnação
 - [ ] Conferi retificações na página oficial
 
-O [catálogo de módulos](https://github.com/e-cidade/modulos-ecidade) ajuda na comparação, mas não comprova que um módulo esteja homologado em cada distribuição.
+O [catálogo de módulos](../modulos/README.md) ajuda na comparação, mas não comprova que um módulo esteja homologado em cada distribuição.
