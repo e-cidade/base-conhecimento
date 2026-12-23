@@ -46,9 +46,11 @@ O espaço é comunitário e impessoal, sem preferência por organizações, pres
 | Entender quais projetos e distribuições existem | [Inventário de repositórios e fontes](documentacao/fontes/repositorios-e-cidade.md) |
 | Compreender arquitetura e componentes | [Arquitetura](arquitetura/README.md) |
 | Preparar uma investigação ou ambiente de desenvolvimento | [Desenvolvimento e qualidade](desenvolvimento/README.md) |
+| Saber quais módulos o e-Cidade reúne | [Catálogo de módulos](modulos/README.md) |
 | Encontrar orientações de operação e uso | [Manuais](manuais/README.md) |
 | Analisar integrações | [Integrações](integracoes/README.md) |
 | Encontrar e avaliar licitações | [Licitações](licitacoes/README.md) |
+| Ver quais sistemas os municípios utilizam | [Observatório](https://e-cidade.github.io/modulos-ecidade/) |
 | Trabalhar com IA | [ChatGPT](ferramentas/chatgpt/README.md), [Codex](ferramentas/codex/README.md), [Copilot](ferramentas/copilot/README.md) e [Claude Code](ferramentas/claude/README.md) |
 | Compartilhar uma descoberta ou corrigir uma informação | [Guia de contribuição](governanca/contribuicao.md) |
 
@@ -60,6 +62,7 @@ Antes de aplicar uma orientação técnica, identifique a distribuição e o com
 | --- | --- |
 | [Documentação e fontes](documentacao/README.md) | Proveniência, classificação das evidências e referências por revisão |
 | [Arquitetura](arquitetura/README.md) | Componentes observados e particularidades das distribuições |
+| [Módulos](modulos/README.md) | Catálogo funcional por área, com a finalidade de cada módulo |
 | [Desenvolvimento](desenvolvimento/README.md) | Ambiente, investigação de código e validações |
 | [Padrões](padroes/README.md) | Convenções documentais e critérios de revisão |
 | [Manuais](manuais/README.md) | Localização e uso dos materiais de referência |

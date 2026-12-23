@@ -12,7 +12,8 @@ Estado: **verificado por leitura estática e amostral**, em 2026-11-20. Fontes e
 | portal-servidor | Aplicação Laravel/Inertia/Vue separada | Não herda automaticamente runtime do ERP |
 | nextcloud-integrator | Núcleo PHP, adaptadores por distribuição e app Nextcloud | MVP experimental |
 | ecidade_login | App de autenticação no Nextcloud | Não confundir com armazenamento documental |
-| manuais / modulos-ecidade | Acervo e catálogo funcional | Não comprovam implementação de cada recurso |
+| manuais | Acervo de manuais | Não comprova implementação de cada recurso |
+| modulos-ecidade | Observatório de softwares municipais; o [catálogo de módulos](../modulos/README.md) fica nesta base | Não comprova implementação de cada recurso |
 
 ## Estrutura e dependências
 

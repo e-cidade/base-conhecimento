@@ -96,6 +96,8 @@ NOT ("antivírus" OR "Microsoft")
 
 Consulte também o site e o diário oficial do município. Alguns usam plataforma própria.
 
+Para saber qual sistema o município já utiliza, veja o [observatório](https://e-cidade.github.io/modulos-ecidade/). Ausência de registro não significa ausência de sistema.
+
 ## 8. Triagem rápida
 
 1. O objeto é gestão pública ou só uma área, como educação? Há módulos sem equivalente na distribuição usada?
