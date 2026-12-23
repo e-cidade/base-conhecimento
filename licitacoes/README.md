@@ -111,7 +111,8 @@ Para saber qual sistema o município já utiliza, veja o [observatório](https:/
 Acrescente termos, portais ou editais por Pull Request, conforme o [guia de contribuição](../governanca/contribuicao.md).
 
 - Use apenas informação de ato público e cite número, órgão e data.
-- Publique editais só depois da sessão.
+- Publique editais só depois da sessão. Confira o prazo atual no PNCP, pois a data pode ter mudado.
+- Inclua o link do PNCP ou da página oficial.
 - Não inclua propostas, preços ofertados, estratégia, certidões, atestados, contatos nem nomes de pessoas.
 - Não anexe os PDFs; indique onde o documento foi publicado.
 
