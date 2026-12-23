@@ -37,7 +37,7 @@ As variações do nome de cada empresa foram agrupadas. Um município pode apare
 
 - Há falsos positivos, sobretudo em "Outros": clínicas, relógios de ponto e sistemas de trânsito.
 - A busca do PNCP ignora o hífen; pesquisar só "e-cidade" devolve tudo que contém "cidade".
-- O PNCP derruba conexões em sequência rápida. A coleta pausa entre consultas e leva vários minutos.
+- O PNCP derruba conexões em sequência rápida. A coleta pausa entre consultas e leva vários minutos. Se parte das consultas falhar, os registros anteriores são mantidos; veja o campo `consultas` do arquivo e repita mais tarde.
 
 ## Repetir a coleta
 

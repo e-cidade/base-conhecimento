@@ -91,10 +91,17 @@ if (consultas.every(c => c.erro)) {
   console.error('Nenhuma consulta funcionou; arquivo não alterado.');
   process.exit(1);
 }
+const arquivo = path.join(destino, `candidatos-${uf ? uf.toLowerCase() : 'ecidade'}.json`);
+// Se alguma consulta falhou, mantém os registros anteriores que não voltaram desta vez.
+if (consultas.some(c => c.erro) && fs.existsSync(arquivo)) {
+  const vistos = new Set([...contratos.values()].map(r => r.fonte));
+  const mantidos = JSON.parse(fs.readFileSync(arquivo, 'utf8')).registros.filter(r => !vistos.has(r.fonte));
+  for (const r of mantidos) contratos.set(r.fonte, r);
+  console.error(`Coleta incompleta: ${mantidos.length} registros anteriores mantidos.`);
+}
 const registros = [...contratos.values()].sort((a, b) =>
   a.uf.localeCompare(b.uf) || a.municipio.localeCompare(b.municipio, 'pt-BR')
   || (b.vigencia_fim ?? '').localeCompare(a.vigencia_fim ?? '') || a.fonte.localeCompare(b.fonte));
-const arquivo = path.join(destino, `candidatos-${uf ? uf.toLowerCase() : 'ecidade'}.json`);
 fs.mkdirSync(destino, { recursive: true });
 fs.writeFileSync(arquivo, JSON.stringify({
   aviso: 'Candidatos coletados automaticamente e NÃO revisados. Fornecedor contratado não comprova qual sistema está em uso.',
