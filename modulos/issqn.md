@@ -111,7 +111,8 @@ Pela leitura do código, estes trechos podem falhar. Nada disso foi testado.
 - **[Protocolo e CGM](protocolo.md):** a inscrição parte de um CGM e pode indicar um processo.
 - **[Cadastro imobiliário e IPTU](iptu.md):** a inscrição pode ser ligada à matrícula do imóvel.
 - **[Tesouraria](tesouraria.md):** recebe os pagamentos.
-- **Fiscalização e dívida ativa:** fazem o levantamento fiscal e a cobrança. Ainda não têm página.
+- **[Dívida ativa](divida-ativa.md):** recebe o ISSQN não pago.
+- **Fiscalização:** faz o levantamento fiscal. Ainda não tem página.
 
 ## Manual
 
