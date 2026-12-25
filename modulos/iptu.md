@@ -96,7 +96,7 @@ As regras do cálculo abaixo foram lidas nos scripts de atualização do banco (
 - **[Protocolo e CGM](protocolo.md):** proprietários e promitentes vêm do CGM. Isenção, averbação e baixa podem indicar um processo.
 - **[Tesouraria](tesouraria.md):** recebe os pagamentos dos carnês.
 - **[ISSQN e alvará](issqn.md):** a inscrição municipal pode ser ligada a uma matrícula.
-- **Dívida ativa:** recebe o IPTU não pago. Ainda não tem página.
+- **[Dívida ativa](divida-ativa.md):** recebe o IPTU não pago.
 
 ## Manual
 

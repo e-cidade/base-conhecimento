@@ -20,6 +20,8 @@ Tarefas, regras, tabelas e telas de cada módulo:
 - [Tesouraria](tesouraria.md)
 - [Cadastro imobiliário e IPTU](iptu.md)
 - [ISSQN e alvará](issqn.md)
+- [Arrecadação](arrecadacao.md)
+- [Dívida ativa](divida-ativa.md)
 
 As demais serão escritas aos poucos. Para contribuir com uma, siga a estrutura dessas páginas.
 
@@ -34,6 +36,7 @@ As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo,
 | `emp`, `con` | Empenho e contabilidade; `con` também aparece em telas de configuração |
 | `orc`, `cai` | Orçamento e tesouraria; `cai` também aparece em telas de débitos e carnês |
 | `cad`, `iss` | Cadastro imobiliário e IPTU, ISSQN e alvará |
+| `arr`, `div` | Arrecadação e dívida ativa |
 | `1`, `2`, `3`, `4` | Cadastro, relatório, consulta e procedimento |
 | `001`, `002`, `003` em cadastros | Inclusão, alteração e exclusão |
 | `001`, `002` em relatórios | Filtros e emissão |
@@ -117,8 +120,8 @@ As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo,
 | Módulo / conjunto funcional | Finalidade |
 | --- | --- |
 | [Cadastro Imobiliário / IPTU](iptu.md) | Cadastro e processamento de rotinas do IPTU. |
-| Arrecadação | Débitos, emissão e rotinas de arrecadação. |
-| Dívida Ativa | Inscrição, cobrança e certidões de dívida. |
+| [Arrecadação](arrecadacao.md) | Débitos, emissão e rotinas de arrecadação. |
+| [Dívida Ativa](divida-ativa.md) | Inscrição, cobrança e certidões de dívida. |
 | [ISSQN / NFS-e](issqn.md) | Rotinas de ISS e nota fiscal de serviços. |
 | ITBI | Solicitações e rotinas do imposto de transmissão. |
 | Contribuição de Melhoria | Cadastros e rotinas de contribuição. |

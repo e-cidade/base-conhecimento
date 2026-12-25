@@ -94,7 +94,7 @@ A pasta `caixa` também tem telas de débitos, carnês e parcelamentos. Elas fic
 - **[Empenho](empenho.md):** a agenda de pagamentos fica lá; os pagamentos são autenticados na tesouraria.
 - **[Orçamento](orcamento.md):** fornece as receitas previstas.
 - **[Contabilidade](contabilidade.md):** recebe os lançamentos da arrecadação e dos slips.
-- **Tributos ([IPTU](iptu.md) e [ISSQN](issqn.md)):** emite os débitos pagos no caixa ou no banco.
+- **Tributos ([IPTU](iptu.md), [ISSQN](issqn.md) e [arrecadação](arrecadacao.md)):** emite os débitos pagos no caixa ou no banco.
 
 ## Manual
 
