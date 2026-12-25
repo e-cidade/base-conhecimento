@@ -14,6 +14,8 @@ Tarefas, regras, tabelas e telas de cada módulo:
 - [Compras](compras.md)
 - [Licitações](licitacoes.md)
 - [Contratos](contratos.md)
+- [Empenho](empenho.md)
+- [Contabilidade](contabilidade.md)
 
 As demais serão escritas aos poucos. Para contribuir com uma, siga a estrutura dessas páginas.
 
@@ -25,6 +27,7 @@ As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo,
 | --- | --- |
 | `pat`, `mat`, `pro` ou `prot` | Patrimônio, material e protocolo |
 | `com`, `lic`, `aco` ou `ac` | Compras, licitações e contratos |
+| `emp`, `con` | Empenho e contabilidade; `con` também aparece em telas de configuração |
 | `1`, `2`, `3`, `4` | Cadastro, relatório, consulta e procedimento |
 | `001`, `002`, `003` em cadastros | Inclusão, alteração e exclusão |
 | `001`, `002` em relatórios | Filtros e emissão |
@@ -48,8 +51,8 @@ As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo,
 
 | Módulo / conjunto funcional | Finalidade |
 | --- | --- |
-| Contabilidade | Escrituração, lançamentos, contas e demonstrativos. |
-| Empenho e execução orçamentária | Empenhos, liquidações e ciclo da despesa. |
+| [Contabilidade](contabilidade.md) | Escrituração, lançamentos, contas e demonstrativos. |
+| [Empenho e execução orçamentária](empenho.md) | Empenhos, liquidações e ciclo da despesa. |
 | Tesouraria (Caixa) | Contas, movimentações, pagamentos e conciliação. |
 | Planejamento e Orçamento | PPA, LDO, LOA e dotações orçamentárias. |
 | Custos | Apuração e critérios de rateio de custos. |
