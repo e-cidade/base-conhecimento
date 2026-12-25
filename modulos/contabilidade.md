@@ -85,8 +85,8 @@ O código principal está em [`EventoContabil.model.php`](https://github.com/e-c
 - **[Empenho](empenho.md):** empenho, liquidação, pagamento e restos a pagar.
 - **[Material](material.md) e [Patrimônio](patrimonio.md):** movimentação de estoque, depreciação, reavaliação e baixa.
 - **[Contratos](contratos.md):** lançamentos de controle. O apostilamento respeita a data do período patrimonial.
-- **Tesouraria:** arrecadação de receita e slips.
-- **Orçamento:** abertura do exercício e suplementações.
+- **[Tesouraria](tesouraria.md):** arrecadação de receita e slips.
+- **[Orçamento](orcamento.md):** abertura do exercício e suplementações.
 
 ## Manual
 

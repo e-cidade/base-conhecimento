@@ -83,10 +83,10 @@ As tabelas `empnota` (nota) e `pagordem` (ordem de pagamento) completam o ciclo.
 ## Ligação com outros módulos
 
 - **[Compras](compras.md), [Licitações](licitacoes.md) e [Contratos](contratos.md):** geram autorizações de empenho.
-- **Orçamento:** fornece as dotações e o saldo.
+- **[Orçamento](orcamento.md):** fornece as dotações e o saldo.
 - **[Material](material.md) e [Patrimônio](patrimonio.md):** recebem os itens das notas.
 - **[Contabilidade](contabilidade.md):** empenho, liquidação e pagamento geram lançamentos.
-- **Tesouraria:** autentica os pagamentos.
+- **[Tesouraria](tesouraria.md):** autentica os pagamentos.
 
 ## Manual
 
