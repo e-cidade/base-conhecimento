@@ -22,6 +22,8 @@ Tarefas, regras, tabelas e telas de cada módulo:
 - [ISSQN e alvará](issqn.md)
 - [Arrecadação](arrecadacao.md)
 - [Dívida ativa](divida-ativa.md)
+- [Cadastro de servidores](servidores.md)
+- [Folha de pagamento](folha-de-pagamento.md)
 
 As demais serão escritas aos poucos. Para contribuir com uma, siga a estrutura dessas páginas.
 
@@ -37,6 +39,7 @@ As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo,
 | `orc`, `cai` | Orçamento e tesouraria; `cai` também aparece em telas de débitos e carnês |
 | `cad`, `iss` | Cadastro imobiliário e IPTU, ISSQN e alvará |
 | `arr`, `div` | Arrecadação e dívida ativa |
+| `pes`, `rec` | Folha e cadastro de servidores; assentamentos, portarias e estágio probatório |
 | `1`, `2`, `3`, `4` | Cadastro, relatório, consulta e procedimento |
 | `001`, `002`, `003` em cadastros | Inclusão, alteração e exclusão |
 | `001`, `002` em relatórios | Filtros e emissão |
@@ -84,8 +87,8 @@ As telas antigas ficam em `resources/legacy/`. O nome costuma indicar o módulo,
 
 | Módulo / conjunto funcional | Finalidade |
 | --- | --- |
-| Pessoal e Folha de Pagamento | Servidores, cálculos de folha e rotinas de pessoal. |
-| Recursos Humanos | Cargos, lotações e rotinas de gestão de pessoal. |
+| [Pessoal](servidores.md) e [Folha de Pagamento](folha-de-pagamento.md) | Servidores, cálculos de folha e rotinas de pessoal. |
+| [Recursos Humanos](servidores.md) | Cargos, lotações e rotinas de gestão de pessoal. |
 | eSocial | Formatação, fila e processamento de eventos. |
 | Estágio Probatório | Comissões, critérios, agendas e avaliações de estágio. |
 | Ponto Eletrônico | Importação de marcações, justificativas, espelho e cálculo de horas. |
