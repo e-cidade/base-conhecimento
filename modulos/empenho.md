@@ -87,6 +87,7 @@ As tabelas `empnota` (nota) e `pagordem` (ordem de pagamento) completam o ciclo.
 - **[Material](material.md) e [Patrimônio](patrimonio.md):** recebem os itens das notas.
 - **[Contabilidade](contabilidade.md):** empenho, liquidação e pagamento geram lançamentos.
 - **[Tesouraria](tesouraria.md):** autentica os pagamentos.
+- **[Folha de pagamento](folha-de-pagamento.md):** gera os empenhos da folha.
 
 ## Manual
 
